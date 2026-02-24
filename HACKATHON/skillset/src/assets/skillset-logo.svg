@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@600&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- Background (transparent) -->
+
+  <!-- Icon mark: 2x2 grid squares -->
+  <!-- Top-left square (solid) -->
+  <rect x="0" y="0" width="44" height="44" rx="6" fill="#1A1814"/>
+  <!-- Top-right square -->
+  <rect x="52" y="0" width="40" height="40" rx="5" fill="#1A1814"/>
+  <!-- Bottom-left square -->
+  <rect x="0" y="52" width="40" height="40" rx="5" fill="#1A1814"/>
+  <!-- Bottom-right square (dimmed) -->
+  <rect x="52" y="52" width="40" height="40" rx="5" fill="#1A1814" opacity="0.25"/>
+
+  <!-- SKILLSET wordmark -->
+  <text
+    x="112"
+    y="72"
+    font-family="'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif"
+    font-weight="600"
+    font-size="40"
+    letter-spacing="2"
+    fill="#1A1814"
+  >SKILLSET</text>
+
+  <!-- Tagline -->
+  <text
+    x="114"
+    y="94"
+    font-family="'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif"
+    font-weight="400"
+    font-size="11"
+    letter-spacing="2.5"
+    fill="#A09990"
+  >ETEEAP · RA 12124</text>
+</svg>
